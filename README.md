@@ -1,2 +1,3 @@
-# core-iot-platform-k3fg
-Automated issue comment bot repository
+# Core Iot Platform K3Fg
+
+Automated issue comment bot repository.
